@@ -1,2 +1,2 @@
-# My-First-Project
+# Smart Classroom Management System
 My first project on GitHub
